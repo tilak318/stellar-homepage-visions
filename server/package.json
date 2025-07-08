@@ -4,11 +4,16 @@
   "description": "Backend server for Tryzen IQ application",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["nodejs", "express", "mongodb", "email"],
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "email"
+  ],
   "author": "Tryzen IQ",
   "license": "ISC",
   "dependencies": {
